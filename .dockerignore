@@ -1,0 +1,8 @@
+# Keeps COPY . . from shipping the local venv, git history and local MLflow data.
+.git
+.venv
+__pycache__
+*.pyc
+mlflow.db
+mlruns
+mlartifacts

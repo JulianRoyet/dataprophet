@@ -12,6 +12,9 @@ class CustomerFeatures (BaseModel):
     latitude: float = Field(..., ge=-90, le=90)
     longitude: float = Field(..., ge=-180, le=180)
 
+class HelpData(CustomerFeatures):
+    label: int = Field(..., ge=1900, le=2026)  # the real planting year
+
 class PredictionResponse  (BaseModel):
     year: float = Field(..., ge=1900, le=2026)  
 
